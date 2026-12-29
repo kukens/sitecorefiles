@@ -1,0 +1,11 @@
+# may contain OAuth secrets, do not commit
+.sitecore/user.json
+
+# package reference cache
+
+# Ephemeral index caches used by serialization, do not commit
+.scindex
+
+# Don't commit packages
+/.vs
+/.vscode
